@@ -1,22 +1,9 @@
-# Keep the published repository focused on the two datasets and notebooks.
-# All other local material (raw data, builders, notes, backups, environments)
-# stays on disk but is excluded from Git.
-/*
-!/.gitignore
-!/README.md
-!/work/
-!/notebooks/
+.venv/
 
-/work/*
-!/work/mtf_form3_2018_2024.csv
-!/work/mtf_grades8_10_2018_2024.csv
+/PROPOSAL.md
 
-/notebooks/*
-!/notebooks/01_simple_eda.ipynb
-!/notebooks/02_lower_eda.ipynb
-
-# System files and notebook/Python caches, wherever they appear.
 .DS_Store
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
 .ipynb_checkpoints/

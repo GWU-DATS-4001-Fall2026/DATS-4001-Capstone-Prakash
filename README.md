@@ -11,4 +11,4 @@ This project explores social media use and substance use patterns using the Moni
 
 ## Sources
 
-Data are derived from the [Monitoring the Future public-use studies at ICPSR](https://www.icpsr.umich.edu/sites/nahdap/view/collections/35). Younger-grade studies: [2018](https://www.icpsr.umich.edu/web/NAHDAP/studies/37415), [2019](https://www.icpsr.umich.edu/web/NAHDAP/studies/37842), [2020](https://www.icpsr.umich.edu/web/NAHDAP/studies/38189), [2021](https://www.icpsr.umich.edu/web/NAHDAP/studies/38502), [2022](https://www.icpsr.umich.edu/web/NAHDAP/studies/38883), [2023](https://www.icpsr.umich.edu/web/NAHDAP/studies/39171), [2024](https://www.icpsr.umich.edu/web/NAHDAP/studies/39445).
+Data are derived from the [Monitoring the Future public-use studies at ICPSR](https://www.icpsr.umich.edu/sites/nahdap/view/collections/35).
