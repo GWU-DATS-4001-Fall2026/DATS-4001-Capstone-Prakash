@@ -4,11 +4,14 @@ This project explores social media use and substance use patterns using the Moni
 
 ## Files
 
-| Group | Dataset | EDA notebook |
-|---|---|---|
-| Grade 12, Form 3 | [CSV](work/mtf_form3_2018_2024.csv) | [Grade 12 EDA](notebooks/01_simple_eda.ipynb) |
-| Grades 8 and 10, all forms | [CSV](work/mtf_grades8_10_2018_2024.csv) | [Grade 8/10 EDA](notebooks/02_lower_eda.ipynb) |
+| Notebook | Data |
+|---|---|
+| [Grade 8 EDA](notebooks/01_grade8_eda.ipynb) | [mtf_grade8_2018_2024.csv](data/mtf_grade8_2018_2024.csv) |
+| [Grade 10 EDA](notebooks/02_grade10_eda.ipynb) | [mtf_grade10_2018_2024.csv](data/mtf_grade10_2018_2024.csv) |
+| [Grade 12 EDA](notebooks/03_grade12_eda.ipynb) | [mtf_grade12_2018_2024.csv](data/mtf_grade12_2018_2024.csv) |
+| [Clustering](notebooks/04_clustering.ipynb) | [mtf_clustering_2018_2024.csv](data/mtf_clustering_2018_2024.csv) |
+
 
 ## Sources
 
-Data are derived from the [Monitoring the Future public-use studies at ICPSR](https://www.icpsr.umich.edu/sites/nahdap/view/collections/35).
+Data is derived from [Monitoring the Future public-use studies at ICPSR](https://www.icpsr.umich.edu/web/NAHDAP/series/35).
