@@ -1,6 +1,6 @@
 # DATS-4001 Capstone — Dhruv Prakash
 
-This project explores social media use and substance use patterns using the Monitoring the Future (MTF) survey data to assess patterns in risk and addiction among adolescents.
+This project explores social media use and substance use patterns using the Monitoring the Future (MTF) survey data to assess patterns in addiction and academic performance among adolescents.
 
 ## Files
 
