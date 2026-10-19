@@ -1,16 +1,17 @@
 # DATS-4001 Capstone — Dhruv Prakash
 
-This project explores social media use and substance use patterns using the Monitoring the Future (MTF) survey data to assess patterns in addiction and academic performance among adolescents.
+This project asses historical patterns in social-media use and academic grades among 8th, 10th, and 12th graders using Monitoring the Future surveys from 2008–2024.
 
-## Files
+
+## Notebooks and data
 
 | Notebook | Data |
 |---|---|
-| [Grade 8 EDA](notebooks/01_grade8_eda.ipynb) | [mtf_grade8_2018_2024.csv](data/mtf_grade8_2018_2024.csv) |
-| [Grade 10 EDA](notebooks/02_grade10_eda.ipynb) | [mtf_grade10_2018_2024.csv](data/mtf_grade10_2018_2024.csv) |
-| [Grade 12 EDA](notebooks/03_grade12_eda.ipynb) | [mtf_grade12_2018_2024.csv](data/mtf_grade12_2018_2024.csv) |
-| [Clustering](notebooks/04_clustering.ipynb) | [mtf_clustering_2018_2024.csv](data/mtf_clustering_2018_2024.csv) |
-
+| [01: Grade 8 exploration](notebooks/01_grade8_eda.ipynb) | mtf_grade8_2018_2024.csv |
+| [02: Grade 10 exploration](notebooks/02_grade10_eda.ipynb) | mtf_grade10_2018_2024.csv |
+| [03: Grade 12 exploration](notebooks/03_grade12_eda.ipynb) | mtf_grade12_2018_2024.csv |
+| [04: Clustering and PCA](notebooks/04_clustering.ipynb) | mtf_clustering_2018_2024.csv; academic_figure.csv |
+| [05: Complete project analysis](notebooks/05_modeling_analysis.ipynb) | mtf_modeling_hours.csv; mtf_modeling_frequency.csv |
 
 ## Sources
 
